@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "",
+  "count": 0,
+  "items": [],
+  "sources": [
+    "懸賞当確・新着",
+    "懸賞当確・おすすめ"
+  ],
+  "errors": [],
+  "notice": "初回のRSS取得前です。GitHub Actionsを実行してください。"
+}
