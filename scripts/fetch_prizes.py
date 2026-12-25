@@ -17,13 +17,20 @@ FEEDS = [
     ("懸賞当確・おすすめ", "https://www.ken-kaku.com/RSS/index_adv.xml"),
 ]
 
+# 懸賞当確のRSSはRSS 1.0形式のため、タグ名に名前空間が付く
+RSS1 = "{http://purl.org/rss/1.0/}"
+DC = "{http://purl.org/dc/elements/1.1/}"
+
+# 引用符・空白・タグ記号などを含む不審なURLは採用しない
+SAFE_URL = re.compile(r"https?://[A-Za-z0-9._~:/?#\[\]@!$&()*+,;=%-]+")
+
 OUT = Path(__file__).resolve().parents[1] / "data" / "prizes.json"
 
 
 def clean_html(value: str) -> str:
-    value = re.sub(r"(?is)<(script|style).*?>.*?</\\1>", " ", value or "")
+    value = re.sub(r"(?is)<(script|style).*?>.*?</\1>", " ", value or "")
     value = re.sub(r"<[^>]+>", " ", value)
-    return re.sub(r"\\s+", " ", value).strip()
+    return re.sub(r"\s+", " ", value).strip()
 
 
 def text_of(node, names):
@@ -49,8 +56,8 @@ def classify(text: str) -> str:
 
 def extract_deadline(text: str) -> str:
     patterns = [
-        r"(20\\d{2})[年./-](\\d{1,2})[月./-](\\d{1,2})日?",
-        r"(20\\d{2})(\\d{2})(\\d{2})",
+        r"(20\d{2})[年./-](\d{1,2})[月./-](\d{1,2})日?",
+        r"(20\d{2})(\d{2})(\d{2})",
     ]
     for pat in patterns:
         m = re.search(pat, text)
@@ -86,7 +93,7 @@ def parse_feed(label: str, url: str):
         raw = response.read(3_000_000)
 
     root = ET.fromstring(raw)
-    items = root.findall(".//item")
+    items = root.findall(".//item") or root.findall(f".//{RSS1}item")
 
     if not items:
         ns = {"atom": "http://www.w3.org/2005/Atom"}
@@ -95,8 +102,8 @@ def parse_feed(label: str, url: str):
     results = []
 
     for item in items:
-        title = text_of(item, ["title", "{http://www.w3.org/2005/Atom}title"])
-        link = text_of(item, ["link"])
+        title = text_of(item, ["title", f"{RSS1}title", "{http://www.w3.org/2005/Atom}title"])
+        link = text_of(item, ["link", f"{RSS1}link"])
 
         if not link:
             atom_link = item.find("{http://www.w3.org/2005/Atom}link")
@@ -105,17 +112,19 @@ def parse_feed(label: str, url: str):
 
         desc = text_of(item, [
             "description",
+            f"{RSS1}description",
             "{http://www.w3.org/2005/Atom}summary",
             "{http://www.w3.org/2005/Atom}content",
         ])
 
         date_raw = text_of(item, [
             "pubDate",
+            f"{DC}date",
             "{http://www.w3.org/2005/Atom}published",
             "{http://www.w3.org/2005/Atom}updated",
         ])
 
-        if not title or not link.startswith("http"):
+        if not title or not SAFE_URL.fullmatch(link):
             continue
 
         published = ""
@@ -140,7 +149,8 @@ def parse_feed(label: str, url: str):
         results.append({
             "id": uid,
             "title": clean_html(title),
-            "description": clean_html(desc)[:1200],
+            # 転載を避けるため説明文は保存しない(分類・注意判定にのみ使用)
+            "description": "",
             "url": link,
             "source": label,
             "publishedAt": published,
@@ -188,13 +198,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-② 保存
-
-1. GitHubの編集画面に上のコードを全部貼り付けます。
-2. 「Commit changes」を押します。
-3. メインブランチに直接保存します。
-
-ここまでできたら「保存した」と教えてください。
-
-次にActionsを再実行します。今度はファイルの場所と実行コマンドの両方を確認します。

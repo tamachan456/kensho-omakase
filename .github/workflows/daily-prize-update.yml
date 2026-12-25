@@ -6,6 +6,7 @@ on:
     - cron: '17 22 * * *'
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: daily-prize-update
   cancel-in-progress: false
@@ -20,6 +21,8 @@ jobs:
       - name: Fetch RSS feeds
         run: python scripts/fetch_prizes.py
       - name: Commit updated prize index
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -29,4 +32,6 @@ jobs:
           else
             git commit -m 'chore: update daily prize RSS index'
             git push
+            # A push made with GITHUB_TOKEN does not rebuild GitHub Pages, so request it here
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
           fi
