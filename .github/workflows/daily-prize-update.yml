@@ -1,6 +1,11 @@
 name: Daily prize RSS update
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/fetch_prizes.py'
+      - '.github/workflows/daily-prize-update.yml'
   schedule:
     # 07:17 Japan Standard Time (UTC 22:17 on the previous day)
     - cron: '17 22 * * *'
