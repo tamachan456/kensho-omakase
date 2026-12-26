@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T11:45:55.352792+00:00",
-  "count": 16,
+  "updatedAt": "2026-12-26T02:23:24.844847+00:00",
+  "count": 13,
   "items": [
     {
       "id": "ec8f6c16c37a77ef",
@@ -174,47 +174,13 @@
       "verified": false
     },
     {
-      "id": "2b92cb7aac11043f",
-      "title": "くら寿司デジタルお食事券 10,000円分 20名 2026年12月30日締切",
+      "id": "0f3590b67caca5f4",
+      "title": "NOT A HOTELの1泊宿泊券 8名 2026年12月28日締切",
       "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149918",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149926",
       "source": "懸賞当確・おすすめ",
-      "publishedAt": "2026-12-22T12:07:02+00:00",
-      "category": "その他・未分類",
-      "deadline": "2026-12-30",
-      "purchaseHint": "購入不要かどうか未確認",
-      "riskFlag": false,
-      "riskReason": "",
-      "conditions": [
-        "応募条件は公式ページで確認"
-      ],
-      "verified": false
-    },
-    {
-      "id": "4284b5e7c67aef76",
-      "title": "ソーダストリーム CLASSIC スターターキット、すみっコぐらし オリジナルブランケット 1100名 2027年3月23日締切",
-      "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149917",
-      "source": "懸賞当確・おすすめ",
-      "publishedAt": "2026-12-22T12:02:40+00:00",
-      "category": "その他・未分類",
-      "deadline": "2027-03-23",
-      "purchaseHint": "購入不要かどうか未確認",
-      "riskFlag": false,
-      "riskReason": "",
-      "conditions": [
-        "応募条件は公式ページで確認"
-      ],
-      "verified": false
-    },
-    {
-      "id": "f5298308f80e9c83",
-      "title": "カンロ飴セット 100名 2026年12月28日締切",
-      "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149914",
-      "source": "懸賞当確・おすすめ",
-      "publishedAt": "2026-12-22T08:58:36+00:00",
-      "category": "その他・未分類",
+      "publishedAt": "2026-12-23T09:54:43+00:00",
+      "category": "旅行",
       "deadline": "2026-12-28",
       "purchaseHint": "購入不要かどうか未確認",
       "riskFlag": false,
@@ -225,14 +191,14 @@
       "verified": false
     },
     {
-      "id": "efb439e0e84a97d8",
-      "title": "映画オリジナルTシャツ、Soundcore Nebula P1 2名 2026年12月28日締切",
+      "id": "ab12b87a1ca2bdd1",
+      "title": "キッコーマン商品詰め合わせセット 100名 2027年2月28日締切",
       "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149913",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149923",
       "source": "懸賞当確・おすすめ",
-      "publishedAt": "2026-12-22T08:48:20+00:00",
+      "publishedAt": "2026-12-23T09:37:40+00:00",
       "category": "その他・未分類",
-      "deadline": "2026-12-28",
+      "deadline": "2027-02-28",
       "purchaseHint": "購入不要かどうか未確認",
       "riskFlag": false,
       "riskReason": "",
@@ -242,31 +208,14 @@
       "verified": false
     },
     {
-      "id": "e452551637f34642",
-      "title": "QUOカード 100,000円分 1名 2026年12月27日締切",
+      "id": "ffe3e54b7752cd06",
+      "title": "ライブチケット＋関西国際空港発バンコク往復航空券 1名 2027年1月15日締切",
       "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149912",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149919",
       "source": "懸賞当確・おすすめ",
-      "publishedAt": "2026-12-22T08:46:23+00:00",
-      "category": "金券",
-      "deadline": "2026-12-27",
-      "purchaseHint": "購入不要かどうか未確認",
-      "riskFlag": false,
-      "riskReason": "",
-      "conditions": [
-        "応募条件は公式ページで確認"
-      ],
-      "verified": false
-    },
-    {
-      "id": "84d24fc0773795bd",
-      "title": "マキシコシ 回転式チャイルドシート、milkmagic 自動ミルクメーカー など 10名 2027年2月26日締切",
-      "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149911",
-      "source": "懸賞当確・おすすめ",
-      "publishedAt": "2026-12-22T08:41:50+00:00",
-      "category": "その他・未分類",
-      "deadline": "2027-02-26",
+      "publishedAt": "2026-12-22T20:18:45+00:00",
+      "category": "旅行",
+      "deadline": "2027-01-15",
       "purchaseHint": "購入不要かどうか未確認",
       "riskFlag": false,
       "riskReason": "",
