@@ -1,17 +1,34 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T02:48:16.715340+00:00",
-  "count": 12,
+  "updatedAt": "2027-01-02T02:43:06.368040+00:00",
+  "count": 36,
   "items": [
     {
-      "id": "32c7041500465f82",
-      "title": "サッソアッローロ・オーロ 1名 2027年1月24日締切",
+      "id": "69e9af1b8101fae9",
+      "title": "Amazonギフトカード 10,000円分、Anker Japan Soundcore Nebula P1i など 322名 2027年1月7日締切",
       "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149966",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150005",
       "source": "懸賞当確・新着",
-      "publishedAt": "2026-12-29T07:49:20+00:00",
+      "publishedAt": "2027-01-01T11:18:31+00:00",
+      "category": "金券",
+      "deadline": "2027-01-07",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "f75311dee5af7c87",
+      "title": "メイクアイテムが詰まった スペシャルセット 10名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150004",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T08:19:38+00:00",
       "category": "その他・未分類",
-      "deadline": "2027-01-24",
+      "deadline": "2027-01-31",
       "purchaseHint": "購入不要かどうか未確認",
       "riskFlag": false,
       "riskReason": "",
@@ -21,14 +38,65 @@
       "verified": false
     },
     {
-      "id": "43bb74d4e2dfe9b5",
-      "title": "お楽しみ福袋 20名 2027年1月3日締切",
+      "id": "d2bfa06fda0dd1a4",
+      "title": "ほっともっと電子マネー10,000円、BRUNO コンパクトプレート 6名 2027年1月9日締切",
       "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149965",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150003",
       "source": "懸賞当確・新着",
-      "publishedAt": "2026-12-29T06:08:53+00:00",
+      "publishedAt": "2027-01-01T08:16:42+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-09",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "62dcc4513e648eea",
+      "title": "ソニーストアお買い物券 30万円分、PlayStation5 など 109名 2027年2月1日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150002",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T07:53:13+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-02-01",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "4df45553f634d798",
+      "title": "ねどっこ ドッグステップ ワイドタイプ、クオリ 成犬用まぐろ 5名 2027年1月28日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150001",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T07:51:03+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-28",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "243fb3c1ffa3fb88",
+      "title": "ケーキハウス リバージュ 堺ふるさとお菓子詰め合わせセット 3名 2027年1月20日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150000",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T07:50:28+00:00",
       "category": "食品",
-      "deadline": "2027-01-03",
+      "deadline": "2027-01-20",
       "purchaseHint": "購入不要かどうか未確認",
       "riskFlag": false,
       "riskReason": "",
@@ -38,14 +106,31 @@
       "verified": false
     },
     {
-      "id": "7bfa809fb42b9894",
-      "title": "おでんにおすすめのチューブ調味料5点 10名 2027年1月6日締切",
+      "id": "1f57cfa914c7d7bb",
+      "title": "ダンロップ スリクソン Z-STAR ボール、ダンロップ スリクソン Z-STAR ダイヤモンド ボール など 27名 2027年2月15日締切",
       "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149964",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149999",
       "source": "懸賞当確・新着",
-      "publishedAt": "2026-12-29T05:55:29+00:00",
+      "publishedAt": "2027-01-01T07:46:23+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-02-15",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "be7426e7e33b3293",
+      "title": "新年特選福袋 10名 2027年1月17日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149998",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T07:38:58+00:00",
       "category": "食品",
-      "deadline": "2027-01-06",
+      "deadline": "2027-01-17",
       "purchaseHint": "購入不要かどうか未確認",
       "riskFlag": false,
       "riskReason": "",
@@ -55,12 +140,46 @@
       "verified": false
     },
     {
-      "id": "e84919491f95312a",
-      "title": "ワイヤレスヘッドホン、5枚乾燥できるコンパクト衣類乾燥機、エバークック フライパン など 130名 2027年1月31日締切",
+      "id": "d6e0157653b2688a",
+      "title": "SHARP 加湿空気清浄機、スシローお食事券 5,000円分、ムーニー低刺激であんしんおむつセット など 100名 2027年1月31日締切",
       "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149963",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149997",
       "source": "懸賞当確・新着",
-      "publishedAt": "2026-12-29T05:37:36+00:00",
+      "publishedAt": "2027-01-01T07:31:20+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "d70cfbc864f81b8c",
+      "title": "図書カードNEXT3,000円分 10名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149996",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T07:29:56+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "899eb56a6482043b",
+      "title": "QUOカード(5,000円分) 5名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149995",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T07:29:10+00:00",
       "category": "金券",
       "deadline": "2027-01-31",
       "purchaseHint": "購入不要かどうか未確認",
@@ -72,133 +191,422 @@
       "verified": false
     },
     {
-      "id": "2b528395d81e3fb0",
-      "title": "25周年のスープはるさめセット 3名 2027年1月8日締切",
+      "id": "ef356531087c03fc",
+      "title": "森永製菓詰合せ(2,500円相当) 5名 2027年1月31日締切",
       "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149962",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149994",
       "source": "懸賞当確・新着",
-      "publishedAt": "2026-12-29T02:46:02+00:00",
+      "publishedAt": "2027-01-01T07:27:16+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "05a5a05616c3b6e8",
+      "title": "バスケア メディキュア クイック 4錠入 20名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149993",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T07:24:11+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "acf56069f8591fe1",
+      "title": "サーティワンeGift(500円分) 3100名 2027年1月5日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149992",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T07:22:17+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-05",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "cf2849e3adecd9aa",
+      "title": "AGF商品 15名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149991",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T07:19:21+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "7a1fc5ae384f168a",
+      "title": "リンベル カタログギフト、全国百貨店共通商品券 など 12名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149990",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T07:16:15+00:00",
+      "category": "金券",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "10ec914b54a4d4cb",
+      "title": "ミニパンツ型ポーチ カンタム・ロボ、オリジナルQUOカード 5名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149989",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T01:38:25+00:00",
+      "category": "金券",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "6d1610d788c68ba6",
+      "title": "啓翁桜＆山形県産米つや姫 5名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149988",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T01:35:02+00:00",
+      "category": "食品",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "075f3cc113beba69",
+      "title": "エリス コンパクトガード 23cm 羽つき 50名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149987",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T01:34:20+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "53955cf32b5ef755",
+      "title": "ニックン＆セイチャン ジャガードタオル、ランチョンマット 30名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149986",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T01:32:56+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "7fc8896de49647c6",
+      "title": "あじわうカフェオレ 10名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149985",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T01:30:57+00:00",
+      "category": "食品",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "7bc78b917a1a7d65",
+      "title": "ワコール「ハグするブラ 3／4カップブラ」、ワコールメン「ボクサーパンツ」 など 15名 2027年2月1日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149984",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T01:23:20+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-02-01",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "fc878e27b459d4d0",
+      "title": "ハーゲンダッツ ギフト券 総額8万円相当分 100名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149983",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T01:21:16+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "0e09d1fbe969f414",
+      "title": "コルゲンコーワ滋養チャージ 50名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149982",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T01:15:52+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "4d28472cbfb07ffe",
+      "title": "京都肉 和牛モモ肉・肩肉 すき焼き用 15名 2027年1月15日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149981",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T01:13:13+00:00",
+      "category": "食品",
+      "deadline": "2027-01-15",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "9d909a0c375ea1a8",
+      "title": "木下製餡「一口羊羹 8本セット」、図書カード、クオカード など 37名 2027年1月15日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149980",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2027-01-01T01:09:28+00:00",
+      "category": "金券",
+      "deadline": "2027-01-15",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "fa775dec76dba6f5",
+      "title": "ELITE5 Tシャツ／ネックストラップ付きズームライト 3名 2027年1月15日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149979",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2026-12-31T23:08:36+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-15",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "4060814c7343b38a",
+      "title": "キングジム「ツイップ」 3名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149978",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2026-12-31T23:06:11+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "c68c3ca85391735c",
+      "title": "絵本「グランマのふわふわバレリーナ」 3名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149977",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2026-12-31T23:03:23+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ac334105265fbff9",
+      "title": "お年玉 現金100万円、特別限定吟撰ふりかけ 105名 2027年2月15日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149975",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2026-12-31T22:41:12+00:00",
+      "category": "金券",
+      "deadline": "2027-02-15",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "d9e6eecf8ed1accf",
+      "title": "ジュピエル アイブロウマスカラ 3名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149974",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2026-12-31T22:37:13+00:00",
+      "category": "日用品",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "5bd826ad58716aa6",
+      "title": "あおもり米「青天の霹靂」 3名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149973",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2026-12-31T22:24:18+00:00",
+      "category": "食品",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "51eda20863daf221",
+      "title": "ダリヤ製品の詰め合わせ 5名 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149972",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2026-12-31T22:23:36+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "af3047e502b78084",
+      "title": "家庭学習教材のポピー 無料おためし見本 2027年1月31日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12142627",
+      "source": "懸賞当確・新着",
+      "publishedAt": "2026-12-31T22:21:58+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-31",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "652d79735b6bc70d",
+      "title": "デスクトップゲーミングPC G TUNE FG-A7G7T 1名 2027年1月4日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149969",
+      "source": "懸賞当確・おすすめ",
+      "publishedAt": "2026-12-29T23:33:07+00:00",
+      "category": "その他・未分類",
+      "deadline": "2027-01-04",
+      "purchaseHint": "購入不要かどうか未確認",
+      "riskFlag": false,
+      "riskReason": "",
+      "conditions": [
+        "応募条件は公式ページで確認"
+      ],
+      "verified": false
+    },
+    {
+      "id": "c6077eabbaa44b47",
+      "title": "Airstep(エアステップ) 3名 2027年1月8日締切",
+      "description": "",
+      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149968",
+      "source": "懸賞当確・おすすめ",
+      "publishedAt": "2026-12-29T23:28:19+00:00",
       "category": "その他・未分類",
       "deadline": "2027-01-08",
-      "purchaseHint": "購入不要かどうか未確認",
-      "riskFlag": false,
-      "riskReason": "",
-      "conditions": [
-        "応募条件は公式ページで確認"
-      ],
-      "verified": false
-    },
-    {
-      "id": "e2ad6e43231ac318",
-      "title": "2027中沢オリジナルカレンダー 30名 2027年1月8日締切",
-      "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149961",
-      "source": "懸賞当確・新着",
-      "publishedAt": "2026-12-29T02:30:14+00:00",
-      "category": "その他・未分類",
-      "deadline": "2027-01-08",
-      "purchaseHint": "購入不要かどうか未確認",
-      "riskFlag": false,
-      "riskReason": "",
-      "conditions": [
-        "応募条件は公式ページで確認"
-      ],
-      "verified": false
-    },
-    {
-      "id": "7163e581d848b290",
-      "title": "吉野家デジタルギフト1,000円分 10名 2026年12月31日締切",
-      "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149960",
-      "source": "懸賞当確・新着",
-      "publishedAt": "2026-12-29T02:20:50+00:00",
-      "category": "その他・未分類",
-      "deadline": "2026-12-31",
-      "purchaseHint": "購入不要かどうか未確認",
-      "riskFlag": false,
-      "riskReason": "",
-      "conditions": [
-        "応募条件は公式ページで確認"
-      ],
-      "verified": false
-    },
-    {
-      "id": "d36a6ba945c19dc6",
-      "title": "DOPE＆DRAKKAR「パイソンシェルウォレット 1名 2027年1月21日締切",
-      "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149959",
-      "source": "懸賞当確・新着",
-      "publishedAt": "2026-12-29T02:18:03+00:00",
-      "category": "その他・未分類",
-      "deadline": "2027-01-21",
-      "purchaseHint": "購入不要かどうか未確認",
-      "riskFlag": false,
-      "riskReason": "",
-      "conditions": [
-        "応募条件は公式ページで確認"
-      ],
-      "verified": false
-    },
-    {
-      "id": "af5456914e3c522e",
-      "title": "Calbee スナック詰合せ(6種各2袋) 100名 2027年1月3日締切",
-      "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149958",
-      "source": "懸賞当確・おすすめ",
-      "publishedAt": "2026-12-28T11:46:46+00:00",
-      "category": "その他・未分類",
-      "deadline": "2027-01-03",
-      "purchaseHint": "購入不要かどうか未確認",
-      "riskFlag": false,
-      "riskReason": "",
-      "conditions": [
-        "応募条件は公式ページで確認"
-      ],
-      "verified": false
-    },
-    {
-      "id": "6c69911238e6032a",
-      "title": "ジョーシンギフトカード 最大 100,000円分 124名 2027年1月11日締切",
-      "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149957",
-      "source": "懸賞当確・おすすめ",
-      "publishedAt": "2026-12-28T11:39:20+00:00",
-      "category": "金券",
-      "deadline": "2027-01-11",
-      "purchaseHint": "購入不要かどうか未確認",
-      "riskFlag": false,
-      "riskReason": "",
-      "conditions": [
-        "応募条件は公式ページで確認"
-      ],
-      "verified": false
-    },
-    {
-      "id": "d19d843cbd4bf8bd",
-      "title": "ごはんのお供と天然わかめスープのギフト、大人のケアミルクCANDY PREMIUM 50名 2027年1月3日締切",
-      "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149956",
-      "source": "懸賞当確・おすすめ",
-      "publishedAt": "2026-12-28T10:47:33+00:00",
-      "category": "その他・未分類",
-      "deadline": "2027-01-03",
-      "purchaseHint": "購入不要かどうか未確認",
-      "riskFlag": false,
-      "riskReason": "",
-      "conditions": [
-        "応募条件は公式ページで確認"
-      ],
-      "verified": false
-    },
-    {
-      "id": "339b2925ba4eb73a",
-      "title": "Amazonギフトカード 最大10,000円分 1055名 2027年1月7日締切",
-      "description": "",
-      "url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149955",
-      "source": "懸賞当確・おすすめ",
-      "publishedAt": "2026-12-28T10:36:32+00:00",
-      "category": "金券",
-      "deadline": "2027-01-07",
       "purchaseHint": "購入不要かどうか未確認",
       "riskFlag": false,
       "riskReason": "",
